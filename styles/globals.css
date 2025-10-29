@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Just a global base feel */
+body {
+ @apply bg-zinc-50 text-zinc-900;
+}
